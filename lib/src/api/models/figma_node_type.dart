@@ -1,0 +1,31 @@
+import 'package:freezed_annotation/freezed_annotation.dart';
+
+@JsonEnum(fieldRename: FieldRename.screamingSnake)
+enum FigmaNodeType {
+  unknown,
+  document,
+  canvas,
+  frame,
+  group,
+  transformGroup,
+  section,
+  vector,
+  booleanOperation,
+  star,
+  line,
+  ellipse,
+  regularPolygon,
+  rectangle,
+  table,
+  tableCell,
+  text,
+  textPath,
+  slice,
+  component,
+  componentSet,
+  instance,
+  sticky,
+  shapeWithText,
+  connector,
+  washiType,
+}

@@ -1,0 +1,23 @@
+name: icon_generator
+description: Generate Dart icon constants from Figma icons
+version: 0.1.0+1
+
+environment:
+  mason: ">=0.1.0-dev.50 <0.1.0"
+
+vars:
+  class_name:
+    type: string
+    description: The name of the icon class
+
+  figma_document_url:
+    type: string
+    description: Source Figma document url
+
+  generated_date:
+    type: string
+    description: Date when the file was generated
+
+  icons:
+    type: list
+    description: List of icon data

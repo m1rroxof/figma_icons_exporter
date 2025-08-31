@@ -1,0 +1,56 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Figma Export - Watch",
+            "type": "dart",
+            "request": "launch",
+            "program": "bin/figma_export.dart",
+            "args": [
+                "watch",
+                "--access-token=some_token",
+                "--url=https://www.figma.com/design/hRLOoLglI9oHeSRAxEtpQx/Untitled?node-id=14-2843&t=mHEUN2sw6svI0EHS-4",
+                "--verbose"
+            ],
+            "console": "terminal",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Debug Figma Export - Export",
+            "type": "dart",
+            "request": "launch",
+            "program": "bin/figma_export.dart",
+            "args": [
+                "export",
+                "--access-token=some_token",
+                "--url=https://www.figma.com/design/hRLOoLglI9oHeSRAxEtpQx/Untitled?node-id=14-2843&t=mHEUN2sw6svI0EHS-4",
+                "--verbose"
+            ],
+            "console": "terminal",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Debug Figma Export - Interactive",
+            "type": "dart",
+            "request": "launch",
+            "program": "bin/figma_export.dart",
+            "args": [
+                "watch",
+                "--verbose"
+            ],
+            "console": "terminal",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Debug Figma Export - Help",
+            "type": "dart",
+            "request": "launch",
+            "program": "bin/figma_export.dart",
+            "args": [
+                "--help"
+            ],
+            "console": "terminal",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
